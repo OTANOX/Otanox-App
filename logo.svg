@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="oxl" x1="12" y1="8" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF8A3D"/>
+      <stop offset="0.55" stop-color="#FF5A1F"/>
+      <stop offset="1" stop-color="#E23E00"/>
+    </linearGradient>
+  </defs>
+  <!-- ring -->
+  <circle cx="32" cy="32" r="19" fill="none" stroke="url(#oxl)" stroke-width="6.5"/>
+  <!-- play triangle -->
+  <path d="M27.5 22.5 L27.5 41.5 L43 32 Z" fill="#FFE9DA"/>
+  <!-- lightning slash (outline matches the app's near-black bg so it reads as a cut) -->
+  <g transform="translate(5.5,5) scale(2.25)">
+    <path d="M13 2 L3 14 H12 L11 22 L21 10 H12 Z"
+          fill="url(#oxl)" stroke="#060606" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+</svg>
